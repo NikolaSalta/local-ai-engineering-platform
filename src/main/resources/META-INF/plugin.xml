@@ -1,0 +1,22 @@
+<idea-plugin>
+    <id>com.localai.platform</id>
+    <name>Local AI Engineering Platform</name>
+    <vendor email="local@example.com">Local AI Platform</vendor>
+
+    <description><![CDATA[
+    Local-first IntelliJ engineering platform with Ollama routing, staged retrieval, temporary analytical workspaces, and traceable execution controls.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="Local AI"
+                anchor="right"
+                factoryClass="com.localai.platform.ui.LocalAiToolWindowFactory"
+                canCloseContents="false"/>
+        <applicationConfigurable
+                displayName="Local AI Engineering Platform"
+                instance="com.localai.platform.settings.LocalAiSettingsConfigurable"/>
+    </extensions>
+</idea-plugin>
